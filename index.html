@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBjn6hp-yzbV9U8mquTkVpGcGEP8W0G956ELu_RUbaYQ&s=10); 
+      background-size: cover;">
+    <form id="form" style=" background-color: rgb(238, 230, 238,0.7); " class=" w-90 p-4 rounded-3xl ml-auto mr-auto mt-30" >
+        <h1 class="font-bold text-2xl m-3 text-center">Register Form</h1>
+        <table>
+            <tr>
+                <td class="p-5"><label for="name">Name : </label></td>
+                <td><input id="name" class="border-2 border-black p-1 outline-none" type="text" placeholder="Enter your Name">
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="2"><p style="color: red;" id="para">  </p></td>
+            </tr>
+            <tr>
+                <td class="p-5"><label for="email">Email : </label></td>
+                <td><input id="email" class="border-2 border-black p-1 outline-none" type="email" placeholder="Enter your Email"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="2"><p style="color: red;" id="para1">  </p></td>
+            </tr>
+            <tr>
+                <td class="p-5"><label for="name">Password : </label></td>
+                <td><input id="pass" class="border-2 border-black p-1 outline-none" type="password" placeholder="Enter your Password"></td>
+             </tr>
+            <tr>
+                <td></td>
+                <td colspan="2"><p style="color: red;" id="para2">  </p></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="m-5 p-2" colspan="2"><button id="submit" class="border-2 border-black bg-purple-800 text-white rounded-2xl p-1 cursor-pointer pl-3 pr-3" type="submit">Submit</button></td>
+            </tr>
+        </table>
+    </form>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
